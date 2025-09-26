@@ -1,0 +1,376 @@
+[
+  {
+    "model": "core.questionnaire",
+    "pk": 1,
+    "fields": {
+      "code": "daily_checkin",
+      "version": 1,
+      "title": "Щоденний чек-ін",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 1,
+    "fields": {
+      "questionnaire": 1,
+      "text": "Настрій (0–10)",
+      "order": 1,
+      "qtype": "int",
+      "meta": {
+        "min": 0,
+        "max": 10
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 2,
+    "fields": {
+      "questionnaire": 1,
+      "text": "Стрес (0–10)",
+      "order": 2,
+      "qtype": "int",
+      "meta": {
+        "min": 0,
+        "max": 10
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 3,
+    "fields": {
+      "questionnaire": 1,
+      "text": "Енергія (0–10)",
+      "order": 3,
+      "qtype": "int",
+      "meta": {
+        "min": 0,
+        "max": 10
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 4,
+    "fields": {
+      "questionnaire": 1,
+      "text": "Сон, годин (0–24)",
+      "order": 4,
+      "qtype": "int",
+      "meta": {
+        "min": 0,
+        "max": 10
+      }
+    }
+  },
+  {
+    "model": "core.questionnaire",
+    "pk": 2,
+    "fields": {
+      "code": "phq9",
+      "version": 1,
+      "title": "PHQ-9",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 7,
+    "fields": {
+      "questionnaire": 2,
+      "text": "Мало інтересу чи радості від занять",
+      "order": 1,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 8,
+    "fields": {
+      "questionnaire": 2,
+      "text": "Поганий настрій, пригніченість чи безнадійність",
+      "order": 2,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 9,
+    "fields": {
+      "questionnaire": 2,
+      "text": "Проблеми зі сном (заснути/прокидання/надмірний сон)",
+      "order": 3,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 10,
+    "fields": {
+      "questionnaire": 2,
+      "text": "Втомлюваність або брак енергії",
+      "order": 4,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 11,
+    "fields": {
+      "questionnaire": 2,
+      "text": "Поганий апетит або переїдання",
+      "order": 5,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 12,
+    "fields": {
+      "questionnaire": 2,
+      "text": "Незадоволеність собою, відчуття провини або невдачі",
+      "order": 6,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 13,
+    "fields": {
+      "questionnaire": 2,
+      "text": "Проблеми з концентрацією уваги",
+      "order": 7,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 14,
+    "fields": {
+      "questionnaire": 2,
+      "text": "Занадто повільні рухи чи мова або навпаки неспокій",
+      "order": 8,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 15,
+    "fields": {
+      "questionnaire": 2,
+      "text": "Думки про те, що краще померти або завдати собі шкоди",
+      "order": 9,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.questionnaire",
+    "pk": 3,
+    "fields": {
+      "code": "gad7",
+      "version": 1,
+      "title": "GAD-7",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 17,
+    "fields": {
+      "questionnaire": 3,
+      "text": "Відчуття нервозності, тривоги або на межі",
+      "order": 1,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 18,
+    "fields": {
+      "questionnaire": 3,
+      "text": "Нездатність зупинити або контролювати занепокоєння",
+      "order": 2,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 19,
+    "fields": {
+      "questionnaire": 3,
+      "text": "Надмірне занепокоєння про різні речі",
+      "order": 3,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 20,
+    "fields": {
+      "questionnaire": 3,
+      "text": "Складність розслабитися",
+      "order": 4,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 21,
+    "fields": {
+      "questionnaire": 3,
+      "text": "Неспокійність настільки, що важко сидіти на місці",
+      "order": 5,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 22,
+    "fields": {
+      "questionnaire": 3,
+      "text": "Легко дратуєтесь або стаєте нестриманими",
+      "order": 6,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "model": "core.question",
+    "pk": 23,
+    "fields": {
+      "questionnaire": 3,
+      "text": "Відчуття страху, ніби щось страшне може статися",
+      "order": 7,
+      "qtype": "likert",
+      "meta": {
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  }
+]
